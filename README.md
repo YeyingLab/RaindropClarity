@@ -111,7 +111,7 @@ The code is implemented based on [WeatherDiffusion](https://github.com/IGITUGraz
 ## License
 The code and models in this repository are licensed under the MIT License for academic and other non-commercial uses.<br>
 For commercial use of the code and models, separate commercial licensing is available. Please contact:
-- Yeying Jin (jinyeying@u.nus.edu)
+- Yeying Jin (jinyeying715@gmail.com)
 - Jonathan Tan (jonathan_tano@nus.edu.sg)
 
 ### Citation
